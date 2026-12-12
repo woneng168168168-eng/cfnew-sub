@@ -1,1 +1,1 @@
-# cfnew-sub
+# cfnew-sub simple two-group subscription
